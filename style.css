@@ -1,0 +1,78 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-size: 20px;
+    background-color: #d7d9e4;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+}
+
+.emoji {
+    background-color: #1d727e;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #c4f0fa;
+}
+
+.emoji h1 {
+    font-size: 64px;
+    margin: 60px 0 10px 0;
+}
+
+.emoji p {
+    margin: 0;
+    color: #A5D8E1;
+}
+
+input {
+    height: 64px;
+    width: 820px;
+    font-size: 22px;
+    padding: 0 24px;
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+    margin-top: auto;
+    margin-bottom: -32px;
+    outline: none;
+}
+
+.emojies {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 20px;
+    max-width: 988px;
+    margin: 80px auto 40px;
+}
+
+.card {
+    background-color: white;
+    width: 316px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+    border-radius: 5px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.icon {
+    font-size: 48px;
+}
+
+.card h2 {
+    font-size: 18px;
+    text-decoration: underline;
+    margin: 15px 0;
+}
+
+.card p {
+    font-size: 14px;
+    margin: 0;
+    color: #3F444A;
+}
